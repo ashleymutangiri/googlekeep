@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--bg-color);
+  --color-foreground: var(--text-color);
+  --color-card: var(--card-color);
+  --color-card-hover: var(--card-hover-color);
+  --color-border: var(--border-color);
+  --color-muted: var(--muted-color);
+}
+
+@layer base {
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #202124;
+    --card-color: #ffffff;
+    --card-hover-color: #f1f3f4;
+    --border-color: #e0e0e0;
+    --muted-color: #5f6368;
+  }
+
+  .dark {
+    --bg-color: #202124;
+    --text-color: #e8eaed;
+    --card-color: #202124;
+    --card-hover-color: #2f3136;
+    --border-color: #5f6368;
+    --muted-color: #9aa0a6;
+  }
+
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
